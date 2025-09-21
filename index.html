@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+       
+        function add()
+        {
+ var x=document.getElementById("n1").value;
+ var y=document.getElementById("n2").value;
+ var z=parseInt(x)+parseInt(y);
+ document.getElementById("result").innerHTML=z;
+        }
+        function sub()
+        {
+ var x=document.getElementById("n1").value;
+ var y=document.getElementById("n2").value;
+ var z=parseInt(x)-parseInt(y);
+ document.getElementById("result").innerHTML=z;
+        }
+        function mul()
+        {
+ var x=document.getElementById("n1").value;
+ var y=document.getElementById("n2").value;
+ var z=parseInt(x)*parseInt(y);
+ document.getElementById("result").innerHTML=z;
+        }
+        function div()
+        {
+ var x=document.getElementById("n1").value;
+ var y=document.getElementById("n2").value;
+ var z=parseInt(x)/parseInt(y);
+ document.getElementById("result").innerHTML=z;
+        }
+        function sqrt(){
+              var x=document.getElementById("n1").value;
+              var z=parseInt(x)*parseInt(x);
+              document.getElementById("result").innerHTML=z;
+        }
+function cube(){
+              var x=document.getElementById("n1").value;
+              var z=parseInt(x)*parseInt(x)*parseInt(x);
+              document.getElementById("result").innerHTML=z;
+        }
+
+    </script>
+</head>
+<body>
+    <h1>SIMPLE CALCULATOR</h1>
+    <div>
+<table border="10">
+<tr>
+       <td colspan="2">
+       <h1 id="result">Answer is:</h1></td></tr>
+<tr>
+       <td><input id="n1" type="text" name="num1" value=""></td>
+       <td><input id="n2" type="text" name="num2" value=""></td>
+</tr>  
+<tr>
+       <td><button onclick="add()">+</button></td>
+       <td><button onclick="sub()">-</button></td>
+</tr>
+<tr>
+       <td><button onclick="mul()">*</button></td>
+       <td><button onclick="div()">/</button></td>
+</tr> 
+<tr>
+       <td><button onclick="sqrt()">sqrt</button></td>
+       <td><button onclick="cube()">cube</button></td>
+</tr> 
+
+</table>
+</div>
+
+</body>
+</html>
